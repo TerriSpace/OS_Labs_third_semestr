@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/prog1.dir/prog1.c.o -o prog1  -Wl,-rpath,"\$ORIGIN:/home/home/Workspace/Labs_OS/Lab4os/build" libimpl1.so -lm 

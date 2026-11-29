@@ -1,0 +1,6 @@
+/home/home/Workspace/Labs_OS/Lab4os/build/CMakeFiles/impl1.dir
+/home/home/Workspace/Labs_OS/Lab4os/build/CMakeFiles/impl2.dir
+/home/home/Workspace/Labs_OS/Lab4os/build/CMakeFiles/prog1.dir
+/home/home/Workspace/Labs_OS/Lab4os/build/CMakeFiles/prog2.dir
+/home/home/Workspace/Labs_OS/Lab4os/build/CMakeFiles/edit_cache.dir
+/home/home/Workspace/Labs_OS/Lab4os/build/CMakeFiles/rebuild_cache.dir
